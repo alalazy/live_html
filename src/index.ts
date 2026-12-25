@@ -34,7 +34,7 @@ joplin.plugins.register({
 
 		await joplin.commands.register({
 			name: 'liveHtml.insertBlock',
-			label: 'Insert Live HTML block',
+			label: 'HTML',
 			iconName: 'fas fa-code',
 			execute: async () => {
 				await joplin.commands.execute('editor.execCommand', {
