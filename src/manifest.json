@@ -1,0 +1,16 @@
+{
+	"manifest_version": 1,
+	"id": "com.alalazy.LiveHtml",
+	"app_min_version": "3.5",
+	"version": "1.0.0",
+	"name": "Live HTML",
+	"description": "Edit HTML/CSS/JS in Markdown code blocks and render them (with script execution) in a sandboxed iframe in the viewer.",
+	"author": "alalazy",
+	"homepage_url": "",
+	"repository_url": "",
+	"keywords": ["html","css","javascript","sandbox"],
+	"categories": [],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}
